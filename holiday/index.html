@@ -471,6 +471,11 @@
   .sticky-cta .sc-txt b{display:block;font-size:17px;color:var(--ink);font-weight:900}
   .sticky-cta a{background:var(--action);color:#fff;text-decoration:none;font-weight:900;font-size:15px;padding:13px 16px;border-radius:40px;white-space:nowrap;box-shadow:0 8px 20px -8px rgba(240,123,34,.75)}
   @media(max-width:760px){ .sticky-cta{display:flex} body{padding-bottom:76px} }
+  /* Callouts sit below the demo video so nothing covers it once it plays (Kathy's feedback). */
+  .vis-stage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+  .vis-stage .device{grid-column:1/-1}
+  .vis-stage .float-tag,.vis-stage .guarantee-badge{position:static;animation:none;transform:none;top:auto;right:auto;bottom:auto;left:auto;z-index:auto;padding:9px 11px;font-size:12.5px;box-shadow:0 6px 18px -12px rgba(16,21,31,.3)}
+  .device .map-badge{display:none}
   /* ===== END HOLIDAY OFFER ADDITIONS ===== */
 </style>
 </head>
