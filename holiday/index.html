@@ -362,12 +362,9 @@
 
   /* faq */
   .faq{max-width:760px;margin:0 auto}
-  details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
-  summary{padding:18px 22px;font-weight:700;font-size:16.5px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
-  summary::-webkit-details-marker{display:none}
-  summary .pl{flex:none;font-size:22px;font-weight:400;color:var(--action);transition:transform .2s}
-  details[open] summary .pl{transform:rotate(45deg)}
-  details .ans{padding:0 22px 20px;color:var(--ink-soft);font-size:15.5px}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+  .faq-item .fq{padding:18px 22px 8px;font-weight:700;font-size:16.5px;line-height:1.3;letter-spacing:0;color:var(--ink)}
+  .faq-item .ans{padding:0 22px 20px;color:var(--ink-soft);font-size:15.5px}
 
   /* footer */
   footer{background:var(--ink);color:rgba(255,255,255,.6);padding:36px 0;text-align:center;font-size:13.5px;margin-top:50px}
@@ -436,8 +433,8 @@
     .founder h2{font-size:23px}
     .final{padding:34px 20px}
     .final h2{font-size:28px}
-    summary{padding:16px;font-size:15.5px}
-    details .ans{padding:0 16px 16px}
+    .faq-item .fq{padding:16px 16px 6px;font-size:15.5px}
+    .faq-item .ans{padding:0 16px 16px}
   }
 
   /* ---- very small phones (<=380px) ---- */
@@ -858,13 +855,13 @@
   <div class="wrap">
     <div class="sec-head rv"><div class="kick">Good to know</div><h2>Frequently asked questions</h2></div>
     <div class="faq">
-      <details class="rv"><summary>Is RV Weather an app?<span class="pl">+</span></summary><div class="ans">No, it's a website you can use from any phone, tablet or computer. Nothing to install.</div></details>
-      <details class="rv"><summary>How is SureRoute different from a weather app?<span class="pl">+</span></summary><div class="ans">Weather apps show you conditions. SureRoute translates those conditions into RV-specific driving impact, then uses them plus your preferences to calculate a safer, more enjoyable route.</div></details>
-      <details class="rv"><summary>How is it different from my GPS?<span class="pl">+</span></summary><div class="ans">It's a planning tool, not a turn-by-turn tracker. Our road database is scrubbed of roads unsuitable for RVs and accounts for your vehicle size and weight. Use your GPS for directions; use SureRoute to choose the route and day.</div></details>
-      <details class="rv"><summary>How does the holiday offer work?<span class="pl">+</span></summary><div class="ans">You pay $69.30 today for 15 months of full access. That's 30% off your first year plus 3 extra months free. You won't be charged again until 2028, and then it's $99/yr only if you keep it. The offer is for new users and ends January 3.</div></details>
-      <details class="rv"><summary>How can I pay?<span class="pl">+</span></summary><div class="ans">By credit card, PayPal, Apple Pay, Amazon Pay or ACH. Your email address is your username.</div></details>
-      <details class="rv"><summary>Can I plan trips in Canada and Mexico?<span class="pl">+</span></summary><div class="ans">Yes. From southern Canada down to Baja Mexico, we've got you covered.</div></details>
-      <details class="rv"><summary>What if it's not for me?<span class="pl">+</span></summary><div class="ans">There's a 30-day money-back guarantee for new users. If it's not earning its place, just let us know.</div></details>
+      <div class="faq-item rv"><h3 class="fq">Is RV Weather an app?</h3><div class="ans">No, it's a website you can use from any phone, tablet or computer. Nothing to install.</div></div>
+      <div class="faq-item rv"><h3 class="fq">How is SureRoute different from a weather app?</h3><div class="ans">Weather apps show you conditions. SureRoute translates those conditions into RV-specific driving impact, then uses them plus your preferences to calculate a safer, more enjoyable route.</div></div>
+      <div class="faq-item rv"><h3 class="fq">How is it different from my GPS?</h3><div class="ans">It's a planning tool, not a turn-by-turn tracker. Our road database is scrubbed of roads unsuitable for RVs and accounts for your vehicle size and weight. Use your GPS for directions; use SureRoute to choose the route and day.</div></div>
+      <div class="faq-item rv"><h3 class="fq">How does the holiday offer work?</h3><div class="ans">You pay $69.30 today for 15 months of full access. That's 30% off your first year plus 3 extra months free. You won't be charged again until 2028, and then it's $99/yr only if you keep it. The offer is for new users and ends January 3.</div></div>
+      <div class="faq-item rv"><h3 class="fq">How can I pay?</h3><div class="ans">By credit card, PayPal, Apple Pay, Amazon Pay or ACH. Your email address is your username.</div></div>
+      <div class="faq-item rv"><h3 class="fq">Can I plan trips in Canada and Mexico?</h3><div class="ans">Yes. From southern Canada down to Baja Mexico, we've got you covered.</div></div>
+      <div class="faq-item rv"><h3 class="fq">What if it's not for me?</h3><div class="ans">There's a 30-day money-back guarantee for new users. If it's not earning its place, just let us know.</div></div>
     </div>
   </div>
 </section>
