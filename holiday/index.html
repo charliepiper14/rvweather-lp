@@ -478,6 +478,13 @@
   .vis-stage .float-tag,.vis-stage .guarantee-badge{position:static;animation:none;transform:none;top:auto;right:auto;bottom:auto;left:auto;z-index:auto;padding:9px 11px;font-size:12.5px;box-shadow:0 6px 18px -12px rgba(16,21,31,.3)}
   .device .map-badge{display:none}
   /* ===== END HOLIDAY OFFER ADDITIONS ===== */
+
+  /* ---------- holiday story strip (Kathy, 3 panels) ---------- */
+  .hstrip{padding:30px 0 6px}
+  .hstrip-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .hstrip figure{margin:0;border-radius:14px;overflow:hidden;box-shadow:var(--shadow);background:var(--paper-2)}
+  .hstrip img{display:block;width:100%;height:auto;aspect-ratio:1/1}
+  @media(max-width:760px){ .hstrip-row{grid-template-columns:1fr;gap:12px;max-width:460px;margin:0 auto} }
 </style>
 </head>
 <body>
@@ -618,6 +625,17 @@
     </div>
   </div>
 </div>
+
+<!-- HOLIDAY STORY STRIP: problem, wish, answer -->
+<section class="hstrip" aria-label="Winter story">
+  <div class="wrap">
+    <div class="hstrip-row">
+      <figure><img src="/go/assets/holiday-strip-1.webp" width="800" height="800" loading="lazy" alt="Two polar bears in camp chairs beside a snowed-in RV. I don't like this surprise. Next time, we check RV Weather sooner."></figure>
+      <figure><img src="/go/assets/holiday-strip-2.webp" width="800" height="800" loading="lazy" alt="A cold couple in camp chairs beside a snowed-in RV. Palm. Trees. Now. RV Weather, get us out!"></figure>
+      <figure><img src="/go/assets/holiday-strip-3.webp" width="800" height="800" loading="lazy" alt="Two birds relaxing in camp chairs by a trailer. You should have checked RV Weather first. You were right."></figure>
+    </div>
+  </div>
+</section>
 
 <!-- OBJECTION / COMPARISON -->
 <section>
